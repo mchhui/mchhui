@@ -19,17 +19,31 @@ SIZ Cloud Team, 2019–2025. Technical Co-Founder (2019–2024) / Part-time Deve
 Visual Computing Research Center, Shenzhen University, 2025 - present. Research Intern.
 
 ### Technical Skills
+
 Java Expert
+
 OpenGL Expert
+
 ECMAscript(Javascript) Advanced
+
 Machine Learning Working knowledge
+
 Blender Working knowledge
+
 BlockBench Working knowledge
+
 Pixel Art Working knowledge
+
 Python Working knowledge
+
 C and C++ Working knowledge
+
 Full-Stack Web Dev Working knowledge
+
 Photoshop Advanced Beginner
+
 Inkscape Advanced Beginner
+
 CUDA Beginner
+
 Computing Hardware Beginner
