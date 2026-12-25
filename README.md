@@ -37,4 +37,5 @@ coming soon
 
 ### Game Info
 The top 3 favorite games: Minecraft, Titanfall, and Dying Light.
+
 ![Steam Card](https://card.yuy1n.io/card/76561198375954310/radical,en,badge,badges,games,reviews)
