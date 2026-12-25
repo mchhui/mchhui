@@ -26,7 +26,7 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 | OpenGL | Expert | Blockbench | Working Knowledge |
 | ECMAScript (JavaScript) | Advanced | Pixel Art | Working Knowledge |
 | Photoshop | Advanced Beginner | Python | Working Knowledge |
-| Inkscape | Advanced Beginner | C | Working Knowledge |
+| Inkscape | Advanced Beginner | C++ | Working Knowledge |
 | C | Proficient | Full-Stack Web Development | Working Knowledge |
 | Machine Learning | Working Knowledge | CUDA | Beginner |
 | Computing Hardware | Beginner | | |
