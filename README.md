@@ -1,4 +1,4 @@
-![Header](./your-header-image-name.png)
+![Header](https://raw.githubusercontent.com/mchhui/mchhui/refs/heads/main/github-header-banner.png)
 ### Experience Bio:
 
 SIZ Cloud Founding Team, 2019 - 2025. Technical Co-Founder (2019–2024) / Part-time Development Engineer (2024–2025). The roots of my computer science learning and business acumen.
