@@ -1,6 +1,6 @@
 ### Study Bio:
 
-SIZ Cloud Founding Team, 2019 - 2025. The roots of my computer science learning and business acumen.
+SIZ Cloud Founding Team, 2019 - 2025. Technical Co-Founder (2019–2024) / Part-time Development Engineer (2024–2025). The roots of my computer science learning and business acumen.
 
 Hainan Middle School, 2022 – 2025. Proud of my alma mater and my self-taught journey in computer graphics during senior high school.
 
@@ -11,12 +11,6 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 ### Interest:
 
 Computer Graphics (Rendering, Animation and Geometry), Computer Science Theory, and Game Arts.
-
-### Job Bio:
-
-SIZ Cloud Team, 2019–2025. Technical Co-Founder (2019–2024) / Part-time Development Engineer (2024–2025).
-
-Visual Computing Research Center, Shenzhen University, 2025 - present. Research Intern.
 
 ### Technical Skills
 
