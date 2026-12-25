@@ -29,7 +29,7 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 | Inkscape | Advanced Beginner | Blender | Working Knowledge |
 | Photoshop | Advanced Beginner | Blockbench | Working Knowledge |
 | CUDA | Beginner | Pixel Art | Working Knowledge |
-| Computing Hardware | Beginner | | |
+| Computing Hardware | Beginner | Video editing | Working Knowledge |
 
 
 ### Paper Awesome
