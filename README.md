@@ -1,4 +1,4 @@
-Study Bio:
+### Study Bio:
 
 SIZ Cloud Team, 2019 - 2025. The roots of my computer science learning.
 
@@ -7,3 +7,29 @@ Hainan Middle School, 2022 – 2025. Proud of my alma mater and my self-taught j
 Shenzhen University, 2025 - present. Pursuing a bachelor’s degree in Computer Science.
 
 Visual Computing Research Center, Shenzhen University, 2025 - present. Research Intern. Grateful for all the support and opportunities here.
+
+### Interest:
+
+Computer Graphics (Rendering, Animation and Geometry), Computer Science Theory, and Game Arts.
+
+### Job Bio:
+
+SIZ Cloud Team, 2019–2025. Technical Co-Founder (2019–2024) / Part-time Development Engineer (2024–2025).
+
+Visual Computing Research Center, Shenzhen University, 2025 - present. Research Intern.
+
+### Technical Skills
+Java Expert
+OpenGL Expert
+ECMAscript(Javascript) Advanced
+Machine Learning Working knowledge
+Blender Working knowledge
+BlockBench Working knowledge
+Pixel Art Working knowledge
+Python Working knowledge
+C and C++ Working knowledge
+Full-Stack Web Dev Working knowledge
+Photoshop Advanced Beginner
+Inkscape Advanced Beginner
+CUDA Beginner
+Computing Hardware Beginner
