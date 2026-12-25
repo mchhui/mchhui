@@ -41,6 +41,9 @@ The top 3 favorite games: Minecraft, Titanfall, and Dying Light.
 ![Steam Card](https://card.yuy1n.io/card/76561198375954310/radical,en,badge,badges,games,reviews)
 
 ### Motto
+
 已睹先人高业在，未闻今人继远猷。
+
 超然心有擎天志，隐穑凡中不入流。
-——《寺中望岳》 丙午冬月，灰灰书
+
+——《寺中望岳》 丙午冬月，自书
