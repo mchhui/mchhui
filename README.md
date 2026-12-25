@@ -20,30 +20,14 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 
 ### Technical Skills
 
-Java Expert
+| Skill | Level | Skill | Level |
+| :--- | :--- | :--- | :--- |
+| Java | Expert | Blender | Working Knowledge |
+| OpenGL | Expert | Blockbench | Working Knowledge |
+| ECMAScript (JavaScript) | Advanced | Pixel Art | Working Knowledge |
+| Photoshop | Advanced Beginner | Python | Working Knowledge |
+| Inkscape | Advanced Beginner | C / C++ | Working Knowledge |
+| Machine Learning | Working Knowledge | Full-Stack Web Development | Working Knowledge |
+| CUDA | Beginner | Computing Hardware | Beginner |
 
-OpenGL Expert
 
-ECMAscript(Javascript) Advanced
-
-Machine Learning Working knowledge
-
-Blender Working knowledge
-
-BlockBench Working knowledge
-
-Pixel Art Working knowledge
-
-Python Working knowledge
-
-C and C++ Working knowledge
-
-Full-Stack Web Dev Working knowledge
-
-Photoshop Advanced Beginner
-
-Inkscape Advanced Beginner
-
-CUDA Beginner
-
-Computing Hardware Beginner
