@@ -32,3 +32,14 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 | Computing Hardware | Beginner | | |
 
 
+### Paper Awesome
+coming soon
+
+### Blog Awesome
+coming soon
+
+### Project Awesome
+coming soon
+
+### Game Info
+The top 3 favorite games: Minecraft, Titanfall, and Dying Light.
