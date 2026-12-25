@@ -47,3 +47,11 @@ The top 3 favorite games: Minecraft, Titanfall, and Dying Light.
 超然心有擎天志，隐穑凡中不入流。
 
 ——《寺中望岳》 丙午冬月，自书
+
+We stand mute and watch the waves.
+
+I took the one less traveled by,
+
+where our fathers watered with their tears.
+
+And that has made all the difference.
