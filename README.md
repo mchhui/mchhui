@@ -1,6 +1,6 @@
 ### Study Bio:
 
-SIZ Cloud Founding Team, 2019 - 2025. The roots of my computer science learning.
+SIZ Cloud Founding Team, 2019 - 2025. The roots of my computer science learning and business acumen
 
 Hainan Middle School, 2022 – 2025. Proud of my alma mater and my self-taught journey in computer graphics during senior high school.
 
