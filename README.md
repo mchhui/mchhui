@@ -13,7 +13,7 @@ Visual Computing Research Center, Shenzhen University, 2025 - present. Research 
 
 Computer Graphics (Rendering, Animation and Geometry), Computer Science Theory, and Game Arts.
 
-### Coding Game Awards
+### Awards
 NOIP 2023 Second Prize
 
 ### Technical Skills
