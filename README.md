@@ -1,5 +1,5 @@
 ![Header](https://raw.githubusercontent.com/mchhui/mchhui/refs/heads/main/github-header-banner.png)
-### Experience Bio:
+### Experience Bio
 
 SIZ Cloud Founding Team, 2019 - 2025. Technical Co-Founder (2019–2024) / Part-time Development Engineer (2024–2025). The roots of my computer science learning and business acumen.
 
@@ -9,7 +9,7 @@ Shenzhen University, 2025 - present. Pursuing a bachelor’s degree in Computer 
 
 Visual Computing Research Center, Shenzhen University, 2025 - present. Research Intern. Grateful for all the support and opportunities here.
 
-### Interest:
+### Interest
 
 Computer Graphics (Rendering, Animation and Geometry), Computer Science Theory, and Game Arts.
 
